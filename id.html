@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Rosa Arimbi | Software Engineer</title>
+	<meta name="description" content="Frontend Developer dengan pengalaman 5+ tahun membangun aplikasi web, dashboard, dan aplikasi desktop dengan Vue.js, Nuxt.js, Electron.js, dan TypeScript.">
+	<link rel="icon" href="assets/img/logoo.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+	<nav>
+		<a href="#projects">Proyek</a>
+		<a href="#experience">Pengalaman</a>
+		<a href="#skills">Keahlian</a>
+		<a href="#contact" class="nav-cta">Kontak</a>
+		<a href="index.html" class="lang" hreflang="en" aria-label="Read in English"><span>EN</span><b>ID</b></a>
+	</nav>
+</header>
+
+<main id="top">
+
+	<!-- HERO -->
+	<section class="hero wrap">
+		<div class="hero-text">
+			<p class="eyebrow"><span class="dot"></span> Terbuka untuk peluang baru</p>
+			<h1>Rosa Arimbi</h1>
+			<p class="role">Software Engineer <em>yang senang membangun aplikasi web dan berbagi ilmu pemrograman.</em></p>
+			<p class="lead">Saya membangun antarmuka web dan desktop yang dipakai setiap hari, bekerja erat dengan designer, backend developer, dan QA untuk mengubah ide dan masukan pengguna menjadi produk yang rapi dan andal. Saya juga seorang instruktur pemrograman yang mengajar anak, remaja, dan mahasiswa — membuat saya terbiasa menjelaskan hal teknis dengan sederhana.</p>
+			<div class="actions">
+				<a href="#projects" class="btn btn-primary">Lihat proyek</a>
+			</div>
+		</div>
+		<div class="hero-photo">
+			<div class="photo-bg"></div>
+			<img src="assets/img/photoprofile.png" alt="Rosa Arimbi memegang laptop">
+			<div class="badge badge-a"><strong>Vue · Nuxt</strong><small>Frontend</small></div>
+			<div class="badge badge-c"><strong>Node · Express</strong><small>Backend</small></div>
+			<div class="badge badge-d"><strong>Scratch · Python</strong><small>Teaching</small></div>
+		</div>
+	</section>
+
+	<!-- STATS -->
+	<section class="wrap stats">
+		<div><strong>5+</strong><span>tahun di pengembangan web</span></div>
+		<div><strong>8</strong><span>klien terlayani</span></div>
+		<div><strong>10+</strong><span>dashboard &amp; aplikasi dirilis</span></div>
+		<div><strong>2.000+</strong><span>jam mengajar pemrograman</span></div>
+	</section>
+
+	<!-- PROJECTS -->
+	<section id="projects" class="wrap section">
+		<div class="section-head">
+			<p class="kicker">01 — Proyek utama</p>
+			<h2>Digital manufacturing &amp; <em>smart factory.</em></h2>
+		</div>
+
+		<div class="projects">
+			<article class="card">
+				<div class="shots"><img src="assets/img/projects/andon-command.png" alt="Tampilan Andon Command PC dan Display Warehouse" loading="lazy"><img src="assets/img/projects/display-warehouse.png" alt="" loading="lazy"></div>
+				<div class="card-body">
+					<p class="tag">Manufaktur · Mesin pertanian</p>
+					<h3>DCS Mainline, Machining &amp; Engine Waiting List</h3>
+					<p>Membangun aplikasi desktop Electron.js yang menghubungkan data produksi proses mainline dan machining ke dashboard monitoring real-time — menampilkan output vs target dan status proses di layar besar lantai produksi — serta pelacakan antrean engine untuk memperlancar alur produksi.</p>
+					<ul class="chips"><li>Electron.js</li><li>Vue.js</li><li>WebSocket</li><li>REST API</li><li>IoT</li><li>Barcode/QR</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="shots"><img src="assets/img/projects/material-input.png" alt="Tampilan input material dan monitoring produksi injection resin" loading="lazy"><img src="assets/img/projects/injection-resin.png" alt="" loading="lazy"></div>
+				<div class="card-body">
+					<p class="tag">Manufaktur · Plastik &amp; finishing</p>
+					<h3>DCS Injection Resin &amp; Painting</h3>
+					<p>Sistem monitoring alur kerja produksi injection resin — proses pencetakan komponen plastik dengan menyuntikkan resin cair ke dalam cetakan — dan painting dalam satu antarmuka, untuk memantau output produksi dan status mesin secara real-time dengan grafik live, terintegrasi dengan mesin dan perangkat IoT.</p>
+					<ul class="chips"><li>Electron.js</li><li>Vue.js</li><li>WebSocket</li><li>REST API</li><li>IoT</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="shots"><img src="assets/img/projects/wms-stock.png" alt="Dashboard Stock Warehouse Management System" loading="lazy"><img src="assets/img/projects/wms-delivery.png" alt="" loading="lazy"></div>
+				<div class="card-body">
+					<p class="tag">Logistik · Pergudangan</p>
+					<h3>Dashboard Warehouse Management System</h3>
+					<p>Dashboard pengelolaan operasional dan inventori gudang, dengan integrasi pemindaian barcode/QR.</p>
+					<ul class="chips"><li>Vue.js/Nuxt.js</li><li>TypeScript</li><li>REST API</li><li>Barcode/QR</li><li>Chart.js</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-body">
+					<p class="tag">Otomotif</p>
+					<h3>Dashboard Monitoring ALC (Assembly Line Control) Mazda</h3>
+					<p>Dashboard untuk memantau status kontrol lini perakitan kendaraan secara langsung, dengan pelacakan progres per tahap perakitan.</p>
+					<ul class="chips"><li>Vue.js/Nuxt.js</li><li>TypeScript</li><li>REST API</li><li>Chart.js</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-body">
+					<p class="tag">Otomotif · Supply chain</p>
+					<h3>Dashboard Monitoring Container &amp; Inventory System</h3>
+					<p>Dashboard monitoring container dan sistem inventori untuk meningkatkan visibilitas pengiriman suku cadang dan stok, dilengkapi tabel data besar dengan filtering, sorting, dan pagination.</p>
+					<ul class="chips"><li>Vue.js/Nuxt.js</li><li>TypeScript</li><li>REST API</li><li>Chart.js</li></ul>
+				</div>
+			</article>
+		</div>
+	</section>
+
+	<!-- EXPERIENCE -->
+	<section id="experience" class="wrap section">
+		<div class="section-head">
+			<p class="kicker">02 — Pengalaman</p>
+			<h2>Perjalanan saya <em>membangun &amp; mengajar.</em></h2>
+		</div>
+
+		<div class="tracks">
+			<div class="track">
+				<p class="track-title"><span aria-hidden="true">&lt;/&gt;</span> Membangun</p>
+				<ol class="tl">
+					<li class="now">
+						<span class="when">Mar 2021 — Sekarang</span>
+						<h4>Front End Developer</h4>
+						<p class="org">PT Stechoq Robotika Indonesia</p>
+						<p>Membangun aplikasi web dan desktop enterprise, dashboard, serta antarmuka data real-time untuk klien dari berbagai industri. Merancang arsitektur komponen reusable yang mempercepat pengembangan modul baru, melakukan code review, dan membimbing developer junior.</p>
+					</li>
+					<li>
+						<span class="when">Sep 2020 — Mar 2021</span>
+						<h4>Back End Developer</h4>
+						<p class="org">PT Unicam Digital Pictures</p>
+						<p>Membangun aplikasi server-side dan REST API dengan Python dan JavaScript di atas MySQL / PostgreSQL, serta mengelola deployment.</p>
+					</li>
+				</ol>
+			</div>
+			<div class="track">
+				<p class="track-title"><span aria-hidden="true">✦</span> Mengajar</p>
+				<ol class="tl">
+					<li class="now">
+						<span class="when">Jun 2026 — Sekarang</span>
+						<h4>Tutor Pemrograman Freelance</h4>
+						<p class="org">PT Eduprima Akselera Cendekia</p>
+						<p>Mengajar web programming dan web design secara online dengan materi praktis berbasis proyek dan latihan coding.</p>
+					</li>
+					<li class="now">
+						<span class="when">Apr 2023 — Sekarang</span>
+						<h4>Guru Pemrograman</h4>
+						<p class="org">Algorithmics Programming School</p>
+						<p>Mengajar Scratch, Python, dan pengembangan web kepada 80+ anak dan remaja, dengan total 2.000+ jam mengajar.</p>
+					</li>
+					<li>
+						<span class="when">Mar 2022 — Jan 2024</span>
+						<h4>Edukator</h4>
+						<p class="org">Kampus Merdeka, Kemendikbud Ristek</p>
+						<p>Menyampaikan sesi edukasi teknologi dan pemrograman, mengevaluasi, dan membimbing siswa.</p>
+					</li>
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<!-- SKILLS -->
+	<section id="skills" class="wrap section">
+		<div class="section-head">
+			<p class="kicker">03 — Keahlian</p>
+			<h2>Tools yang saya pakai <em>untuk berkarya.</em></h2>
+			<p class="muted">Beberapa software dan teknologi yang saya pakai sehari-hari.</p>
+		</div>
+		<div class="groups">
+			<div class="group">
+				<h4>Frontend</h4>
+				<ul class="stack">
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/vuejs.svg" alt="" loading="lazy"></span><span class="face back">Vue.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/nuxtjs.svg" alt="" loading="lazy"></span><span class="face back">Nuxt.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/typescript.svg" alt="" loading="lazy"></span><span class="face back">TypeScript</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/javascript.svg" alt="" loading="lazy"></span><span class="face back">JavaScript</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/tailwindcss.svg" alt="" loading="lazy"></span><span class="face back">Tailwind CSS</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/vuetify.svg" alt="" loading="lazy"></span><span class="face back">Vuetify</span></div></li>
+					<li class="lift"><div class="flip"><span class="face"><img src="assets/img/stack/electron.svg" alt="" loading="lazy"></span><span class="face back">Electron.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/vitejs.svg" alt="" loading="lazy"></span><span class="face back">Vite</span></div></li>
+				</ul>
+			</div>
+			<div class="group">
+				<h4>Backend &amp; Data</h4>
+				<ul class="stack">
+					<li class="lift"><div class="flip"><span class="face"><img src="assets/img/stack/axios.svg" alt="" loading="lazy"></span><span class="face back">Axios</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/nodejs.svg" alt="" loading="lazy"></span><span class="face back">Node.js</span></div></li>
+					<li class="invert"><div class="flip"><span class="face"><img src="assets/img/stack/express.svg" alt="" loading="lazy"></span><span class="face back">Express.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/python.svg" alt="" loading="lazy"></span><span class="face back">Python</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/pandas.svg" alt="" loading="lazy"></span><span class="face back">Pandas</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/php.svg" alt="" loading="lazy"></span><span class="face back">PHP</span></div></li>
+					<li class="lift"><div class="flip"><span class="face"><img src="assets/img/stack/mysql.svg" alt="" loading="lazy"></span><span class="face back">MySQL</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/postgresql.svg" alt="" loading="lazy"></span><span class="face back">PostgreSQL</span></div></li>
+				</ul>
+			</div>
+			<div class="group">
+				<h4>Tools</h4>
+				<ul class="stack">
+					<li class="invert"><div class="flip"><span class="face"><img src="assets/img/stack/github.svg" alt="" loading="lazy"></span><span class="face back">GitHub</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/gitlab.svg" alt="" loading="lazy"></span><span class="face back">GitLab</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/postman.svg" alt="" loading="lazy"></span><span class="face back">Postman</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/figma.svg" alt="" loading="lazy"></span><span class="face back">Figma</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/jira.svg" alt="" loading="lazy"></span><span class="face back">Jira</span></div></li>
+				</ul>
+			</div>
+			<div class="group">
+				<h4>Konsep &amp; Praktik</h4>
+				<ul class="chips"><li>WebSocket</li><li>Polling / SSE</li><li>Visualisasi data (Chart.js)</li><li>Tabel data</li><li>IoT</li><li>Barcode / QR</li><li>CI/CD</li><li>Code review</li><li>Responsive design</li><li>Optimasi performa</li></ul>
+			</div>
+		</div>
+	</section>
+
+	<!-- CONTACT -->
+	<section id="contact" class="wrap contact">
+		<div>
+			<p class="kicker">04 — Kontak</p>
+			<h2>Mari <em>terhubung.</em></h2>
+		</div>
+		<div class="socials">
+			<a href="mailto:rosaarimbi@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg><span>Email</span></a>
+			<a href="https://www.linkedin.com/in/rosa-arimbi/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+			<a href="https://github.com/rosaarimbi/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
+			<a href="assets/file/Rosa_Arimbi_Pramesti_CV_ID.pdf" target="_blank" rel="noopener" aria-label="Unduh CV" title="Unduh CV"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg><span>Unduh CV</span></a>
+		</div>
+	</section>
+</main>
+
+<footer class="wrap footer">©2026, Rosa AP</footer>
+
+</body>
+</html>

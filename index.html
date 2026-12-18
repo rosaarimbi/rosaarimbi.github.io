@@ -1,34 +1,234 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title>Rosa Arimbi || Page</title>
+	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" type="text/css" href="style.css">
-	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<title>Rosa Arimbi — Frontend Developer</title>
+	<meta name="description" content="Frontend Developer with 5+ years building scalable web apps, dashboards and desktop applications with Vue.js, Nuxt.js, Electron.js and TypeScript.">
+	<link rel="icon" href="assets/img/logoo.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
 </head>
 <body>
-	<div id="hero">
-		<div class="info">
-			<h1>Hello! I'm</h1>		   
-			<span>Rosa Arimbi</span></span>
-			<div class="box-info">
-			<p>An experienced Software Engineer with 3+ years of experience working
-				with companies with clients in manufacturing, healthcare, livestock, 
-				and other industries. Good reputation in troubleshooting and improving
-				web development and creating desktop applications.</p>
-			</div>
-			<div class="icon">
-				<a href="../assets/file/resume_rosaarimbi_2024.pdf" target="_blank" class="fa fa-file-pdf-o"> Resume</a>
-				<a href="https://github.com/rosaarimbi/" target="_blank" class="fa fa-github-square"> Github</a>
-				<a href="https://www.linkedin.com/in/rosa-arimbi/" target="_blank" class="fa fa-linkedin-square"> Linkedin</a>	
+
+<header class="nav">
+	<nav>
+		<a href="#projects">Projects</a>
+		<a href="#experience">Experience</a>
+		<a href="#skills">Skills</a>
+		<a href="#contact" class="nav-cta">Contact</a>
+		<a href="id.html" class="lang" hreflang="id" aria-label="Baca dalam Bahasa Indonesia"><b>EN</b><span>ID</span></a>
+	</nav>
+</header>
+
+<main id="top">
+
+	<!-- HERO -->
+	<section class="hero wrap">
+		<div class="hero-text">
+			<p class="eyebrow"><span class="dot"></span> Available for new opportunities</p>
+			<h1>Rosa Arimbi</h1>
+			<p class="role">Software Engineer <em>who enjoys building web apps and teaching others to code.</em></p>
+			<p class="lead">I build web and desktop interfaces that people rely on every day, working closely with designers, backend engineers and QA to turn ideas and user feedback into polished, dependable products. I'm also a programming instructor, teaching kids, teens and students to code — which keeps my fundamentals sharp and my explanations simple.</p>
+			<div class="actions">
+				<a href="#projects" class="btn btn-primary">View projects</a>
 			</div>
 		</div>
-		<div class="img-box">
-			<img src="../assets/img/pattern.png" class="back-img">
-			<img src="../assets/img/photoprofile.png" class="main-img">
+		<div class="hero-photo">
+			<div class="photo-bg"></div>
+			<img src="assets/img/photoprofile.png" alt="Rosa Arimbi holding a laptop">
+			<div class="badge badge-a"><strong>Vue · Nuxt</strong><small>Frontend</small></div>
+			<div class="badge badge-c"><strong>Node · Express</strong><small>Backend</small></div>
+			<div class="badge badge-d"><strong>Scratch · Python</strong><small>Teaching</small></div>
 		</div>
-	</div>
+	</section>
+
+	<!-- STATS -->
+	<section class="wrap stats">
+		<div><strong>5+</strong><span>years in web development</span></div>
+		<div><strong>8</strong><span>clients delivered</span></div>
+		<div><strong>10+</strong><span>dashboards &amp; apps shipped</span></div>
+		<div><strong>2,000+</strong><span>hours teaching programming</span></div>
+	</section>
+
+	<!-- PROJECTS -->
+	<section id="projects" class="wrap section">
+		<div class="section-head">
+			<p class="kicker">01 — Key projects</p>
+			<h2>Digital manufacturing &amp; <em>smart factory.</em></h2>
+		</div>
+
+		<div class="projects">
+			<article class="card">
+				<div class="shots"><img src="assets/img/projects/andon-command.png" alt="Andon Command PC and Display Warehouse screens" loading="lazy"><img src="assets/img/projects/display-warehouse.png" alt="" loading="lazy"></div>
+				<div class="card-body">
+					<p class="tag">Manufacturing · Agricultural machinery</p>
+					<h3>DCS Mainline, Machining &amp; Engine Waiting List</h3>
+					<p>Built an Electron.js desktop application connecting mainline and machining production data to real-time monitoring dashboards — showing output vs target and process status on large factory-floor screens — plus engine queue tracking to keep production flowing.</p>
+					<ul class="chips"><li>Electron.js</li><li>Vue.js</li><li>WebSocket</li><li>REST API</li><li>IoT</li><li>Barcode/QR</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="shots"><img src="assets/img/projects/material-input.png" alt="Material input and resin injection production monitoring screens" loading="lazy"><img src="assets/img/projects/injection-resin.png" alt="" loading="lazy"></div>
+				<div class="card-body">
+					<p class="tag">Manufacturing · Plastics &amp; finishing</p>
+					<h3>DCS Injection Resin &amp; Painting</h3>
+					<p>Production workflow monitoring for resin injection — molding plastic parts by injecting melted resin into molds — and painting in a single interface, tracking production output and machine status in real time with live charts, integrated with machines and IoT devices.</p>
+					<ul class="chips"><li>Electron.js</li><li>Vue.js</li><li>WebSocket</li><li>REST API</li><li>IoT</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="shots"><img src="assets/img/projects/wms-stock.png" alt="Warehouse Management System stock dashboard" loading="lazy"><img src="assets/img/projects/wms-delivery.png" alt="" loading="lazy"></div>
+				<div class="card-body">
+					<p class="tag">Logistics · Warehouse</p>
+					<h3>Warehouse Management System Dashboard</h3>
+					<p>Dashboard for managing warehouse operations and inventory, with barcode/QR scanning integration.</p>
+					<ul class="chips"><li>Vue.js/Nuxt.js</li><li>TypeScript</li><li>REST API</li><li>Barcode/QR</li><li>Chart.js</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-body">
+					<p class="tag">Automotive</p>
+					<h3>Mazda ALC (Assembly Line Control) Monitoring Dashboard</h3>
+					<p>Dashboard to monitor vehicle assembly line control status live, with step-by-step assembly progress tracking.</p>
+					<ul class="chips"><li>Vue.js/Nuxt.js</li><li>TypeScript</li><li>REST API</li><li>Chart.js</li></ul>
+				</div>
+			</article>
+
+			<article class="card">
+				<div class="card-body">
+					<p class="tag">Automotive · Supply chain</p>
+					<h3>Container Monitoring &amp; Inventory System Dashboards</h3>
+					<p>Container monitoring and inventory dashboards that improve visibility of parts shipments and stock, with data-heavy tables featuring filtering, sorting and pagination.</p>
+					<ul class="chips"><li>Vue.js/Nuxt.js</li><li>TypeScript</li><li>REST API</li><li>Chart.js</li></ul>
+				</div>
+			</article>
+		</div>
+	</section>
+
+	<!-- EXPERIENCE -->
+	<section id="experience" class="wrap section">
+		<div class="section-head">
+			<p class="kicker">02 — Experience</p>
+			<h2>Where I've been <em>building &amp; teaching.</em></h2>
+		</div>
+
+		<div class="tracks">
+			<div class="track">
+				<p class="track-title"><span aria-hidden="true">&lt;/&gt;</span> Building</p>
+				<ol class="tl">
+					<li class="now">
+						<span class="when">Mar 2021 — Present</span>
+						<h4>Front End Developer</h4>
+						<p class="org">PT Stechoq Robotika Indonesia</p>
+						<p>Build enterprise web and desktop applications, dashboards and real-time data interfaces for clients across industries. Designed a reusable component architecture that speeds up new modules, run code reviews and mentor junior developers.</p>
+					</li>
+					<li>
+						<span class="when">Sep 2020 — Mar 2021</span>
+						<h4>Back End Developer</h4>
+						<p class="org">PT Unicam Digital Pictures</p>
+						<p>Built server-side apps and REST APIs with Python and JavaScript on MySQL / PostgreSQL, and managed deployments.</p>
+					</li>
+				</ol>
+			</div>
+			<div class="track">
+				<p class="track-title"><span aria-hidden="true">✦</span> Teaching</p>
+				<ol class="tl">
+					<li class="now">
+						<span class="when">Jun 2026 — Present</span>
+						<h4>Freelance Programming Tutor</h4>
+						<p class="org">PT Eduprima Akselera Cendekia</p>
+						<p>Teach web programming and web design online with project-based materials and coding exercises.</p>
+					</li>
+					<li class="now">
+						<span class="when">Apr 2023 — Present</span>
+						<h4>Programming Teacher</h4>
+						<p class="org">Algorithmics Programming School</p>
+						<p>Teach Scratch, Python and web development to 80+ children and teens, with 2,000+ teaching hours.</p>
+					</li>
+					<li>
+						<span class="when">Mar 2022 — Jan 2024</span>
+						<h4>Educator</h4>
+						<p class="org">Kampus Merdeka, Kemendikbud Ristek</p>
+						<p>Delivered technology and programming sessions, evaluated and mentored students.</p>
+					</li>
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<!-- SKILLS -->
+	<section id="skills" class="wrap section">
+		<div class="section-head">
+			<p class="kicker">03 — Toolkit</p>
+			<h2>Tools I use <em>to ship.</em></h2>
+			<p class="muted">Some of the software and technologies I use on a daily basis.</p>
+		</div>
+		<div class="groups">
+			<div class="group">
+				<h4>Frontend</h4>
+				<ul class="stack">
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/vuejs.svg" alt="" loading="lazy"></span><span class="face back">Vue.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/nuxtjs.svg" alt="" loading="lazy"></span><span class="face back">Nuxt.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/typescript.svg" alt="" loading="lazy"></span><span class="face back">TypeScript</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/javascript.svg" alt="" loading="lazy"></span><span class="face back">JavaScript</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/tailwindcss.svg" alt="" loading="lazy"></span><span class="face back">Tailwind CSS</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/vuetify.svg" alt="" loading="lazy"></span><span class="face back">Vuetify</span></div></li>
+					<li class="lift"><div class="flip"><span class="face"><img src="assets/img/stack/electron.svg" alt="" loading="lazy"></span><span class="face back">Electron.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/vitejs.svg" alt="" loading="lazy"></span><span class="face back">Vite</span></div></li>
+				</ul>
+			</div>
+			<div class="group">
+				<h4>Backend &amp; Data</h4>
+				<ul class="stack">
+					<li class="lift"><div class="flip"><span class="face"><img src="assets/img/stack/axios.svg" alt="" loading="lazy"></span><span class="face back">Axios</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/nodejs.svg" alt="" loading="lazy"></span><span class="face back">Node.js</span></div></li>
+					<li class="invert"><div class="flip"><span class="face"><img src="assets/img/stack/express.svg" alt="" loading="lazy"></span><span class="face back">Express.js</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/python.svg" alt="" loading="lazy"></span><span class="face back">Python</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/pandas.svg" alt="" loading="lazy"></span><span class="face back">Pandas</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/php.svg" alt="" loading="lazy"></span><span class="face back">PHP</span></div></li>
+					<li class="lift"><div class="flip"><span class="face"><img src="assets/img/stack/mysql.svg" alt="" loading="lazy"></span><span class="face back">MySQL</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/postgresql.svg" alt="" loading="lazy"></span><span class="face back">PostgreSQL</span></div></li>
+				</ul>
+			</div>
+			<div class="group">
+				<h4>Tools</h4>
+				<ul class="stack">
+					<li class="invert"><div class="flip"><span class="face"><img src="assets/img/stack/github.svg" alt="" loading="lazy"></span><span class="face back">GitHub</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/gitlab.svg" alt="" loading="lazy"></span><span class="face back">GitLab</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/postman.svg" alt="" loading="lazy"></span><span class="face back">Postman</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/figma.svg" alt="" loading="lazy"></span><span class="face back">Figma</span></div></li>
+					<li><div class="flip"><span class="face"><img src="assets/img/stack/jira.svg" alt="" loading="lazy"></span><span class="face back">Jira</span></div></li>
+				</ul>
+			</div>
+			<div class="group">
+				<h4>Concepts &amp; Practices</h4>
+				<ul class="chips"><li>WebSocket</li><li>Polling / SSE</li><li>Data visualization (Chart.js)</li><li>Data tables</li><li>IoT</li><li>Barcode / QR</li><li>CI/CD</li><li>Code review</li><li>Responsive design</li><li>Performance optimization</li></ul>
+			</div>
+		</div>
+	</section>
+
+	<!-- CONTACT -->
+	<section id="contact" class="wrap contact">
+		<div>
+			<p class="kicker">04 — Contact</p>
+			<h2>Let's <em>get in touch.</em></h2>
+		</div>
+		<div class="socials">
+			<a href="mailto:rosaarimbi@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg><span>Email</span></a>
+			<a href="https://www.linkedin.com/in/rosa-arimbi/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span>LinkedIn</span></a>
+			<a href="https://github.com/rosaarimbi/" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg><span>GitHub</span></a>
+			<a href="assets/file/Rosa_Arimbi_Pramesti_CV.pdf" target="_blank" rel="noopener" aria-label="Download CV" title="Download CV"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/><path d="M10 9H8"/></svg><span>Download CV</span></a>
+		</div>
+	</section>
+</main>
+
+<footer class="wrap footer">© 2026 Rosa Arimbi</footer>
 
 </body>
 </html>
